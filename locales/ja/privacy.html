@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="プライバシーポリシー — Mochi Sky">
+  <title>プライバシーポリシー — Mochi Sky</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../language.js" defer></script>
+</head>
+<body data-locale="ja" data-page="privacy" data-root="../../">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="container">
+    <p class="brand">Mochi Sky</p>
+    <nav aria-label="メインナビゲーション"><a href="../../locales/ja/index.html?lang=ja">ホーム</a>
+<a href="../../locales/ja/privacy.html?lang=ja" aria-current="page">プライバシーポリシー</a>
+<a href="../../locales/ja/terms.html?lang=ja">利用規約</a>
+<a href="../../locales/ja/support.html?lang=ja">サポート</a></nav>
+  </div></header>
+  <div class="container language-picker"><details>
+    <summary>言語 · 日本語</summary>
+    <nav aria-label="言語" class="language-links"><a href="../../locales/fr/privacy.html?lang=fr" lang="fr" hreflang="fr">Français</a>
+<a href="../../locales/en/privacy.html?lang=en" lang="en" hreflang="en">English</a>
+<a href="../../locales/ja/privacy.html?lang=ja" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+<a href="../../locales/ko/privacy.html?lang=ko" lang="ko" hreflang="ko">한국어</a>
+<a href="../../locales/de/privacy.html?lang=de" lang="de" hreflang="de">Deutsch</a>
+<a href="../../locales/es-419/privacy.html?lang=es-419" lang="es-419" hreflang="es-419">Español (Latinoamérica)</a>
+<a href="../../locales/pt-BR/privacy.html?lang=pt-BR" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+<a href="../../locales/id/privacy.html?lang=id" lang="id" hreflang="id">Bahasa Indonesia</a>
+<a href="../../locales/vi/privacy.html?lang=vi" lang="vi" hreflang="vi">Tiếng Việt</a>
+<a href="../../locales/hi/privacy.html?lang=hi" lang="hi" hreflang="hi">हिन्दी</a>
+<a href="../../locales/th/privacy.html?lang=th" lang="th" hreflang="th">ไทย</a></nav>
+  </details></div>
+  <main id="main" tabindex="-1" class="container page legal-page"><article><h1>プライバシーポリシー</h1><p class="document-version">最終更新日： <time datetime="2026-12-02">2026-12-02</time> · MU-P03 V1</p><section id="publisher"><h2>1. 提供者と適用範囲</h2><p>Mochi Sky の提供者は Denis Chau です。プライバシーおよびサポートの連絡先：iceland549@gmail.com。本ポリシーは Android・iOS アプリの天気機能、オプション、外部サービスについて説明します。利用できる機能はインストール済みのバージョンによって異なります。ユーザーアカウントや Mochi Sky のクラウドプロフィールは必要ありません。</p></section>
+<section id="cities"><h2>2. 都市と任意の位置情報</h2><p>都市の検索文字列は GeoNames に送信されます。都市を選択すると、タイムゾーン情報を問い合わせる場合もあります。選択した都市と最近の最大5都市の名前、識別子、国、座標、タイムゾーンを端末に保存します。近くの都市を探すように操作した場合に限り、フォアグラウンドでおおよその位置を取得し、GeoNames に送信します。GeoNames は接続元の IP アドレスも受信します。位置情報を拒否して手動で都市を選択できます。継続的な位置追跡やバックグラウンドでの位置取得は行いません。</p></section>
+<section id="weather"><h2>3. 天気予報と太陽情報</h2><p>選択した都市の座標を小数点以下4桁に丸め、Locationforecast の予報取得のため MET Norway に直接送信します。日の出・日の入り時刻を取得する別の Sunrise 3.0 リクエストでは、この座標、日付、時差を送信します。MET Norway は IP アドレスとリクエストの座標を受信してログに記録します。SunCalc による昼夜フェーズの計算は端末内で行います。予報は端末にキャッシュされ、太陽情報の応答は容量を制限したメモリーキャッシュに保存されます。このメモリーはプロセス終了時に失われます。</p></section>
+<section id="local"><h2>4. 設定と端末内保存</h2><p>言語、天気の単位、音、アニメーションとイベントの設定、有効化の選択、一時的なイベント利用権、通知設定と予定、ウィジェット案内の状態、技術的なキャッシュを端末内に保存します。選択内容の復元と、希望した機能の提供に使用します。この実装には Mochi Sky 独自のアカウントサーバーや利用分析サーバーは確認されていません。ただし、ここに記載した外部サービスによる処理は行われる場合があります。</p></section>
+<section id="notifications"><h2>5. 通知とバックグラウンド動作</h2><p>朝と夜のローカル天気まとめは任意で、初期状態では無効です。有効化してシステムで許可すると、通知の予定に必要な設定、識別子、署名、内容を端末に保存します。キャッシュの状態に応じて、画面を開いていなくてもバックグラウンドタスクが選択都市の予報を MET Norway に要求する場合があります。このタスクは現在位置を取得しません。実行はシステムが制御します。Mochi Sky の通知サーバーやプッシュトークンは使用しません。アプリの設定でまとめを、またはシステム設定で通知を無効にできます。</p></section>
+<section id="widgets"><h2>6. Android・iOS ウィジェット</h2><p>ウィジェットは、選択都市の名前と識別子、気温、天気、日時とデータの鮮度、言語、単位を含むローカルのタイムラインを使用します。Android はウィジェットと共有する非公開ストレージを、iOS はローカル画像を含むウィジェット共有領域を使用します。更新はアプリから提供されるデータとシステムの規則に依存します。ウィジェット独自の位置情報・天気プロバイダーは追加しません。ウィジェットの削除でアプリのデータも消えるとは限りません。</p></section>
+<section id="ads"><h2>7. 広告とプライバシーの選択</h2><p>Google AdMob は2つのバナー広告枠と、対象となる一時的な有効化のために任意で開始する Rewarded 広告を提供する場合があります。広告リクエストは SDK の状態と canRequestAds に従い、実装では非パーソナライズ広告を要求します。必要な場合、Google UMP がメッセージと選択を管理します。非パーソナライズ広告でも Google が IP アドレス、IP から推定した位置、識別子、診断情報、性能情報、広告への操作情報を処理する場合があります。アプリは都市、位置、天気、通知を独自のターゲティングパラメーターとして意図的に送信しません。UMP が操作を提供する場合は設定で広告の選択を見直せます。法的情報へのリンクは常に利用できます。</p></section>
+<section id="universe"><h2>8. Mochi Universe と外部リンク</h2><p>Mochi Universe のカタログはアプリ内に含まれます。利用可能な外部リンクは操作後にのみ開き、独自のポリシーを持つサービスへ移動します。このカタログは Mochi Sky のコードにアプリ間トラッキングを追加しません。ただし、外部の広告サービスでは広告の節で説明した処理が行われる場合があります。</p></section>
+<section id="website-support"><h2>9. ウェブサイトとメールサポート</h2><p>本サイトは GitHub Pages を使用し、Cookie、分析ツール、広告トラッカー、サーバーフォーム、外部フォントを追加しません。GitHub は自社のポリシーに従い IP アドレスなどの接続情報を処理する場合があります。サポートにメールを送ると、返信と問題の診断のためにメールアドレス、本文、任意の添付ファイルを処理します。正確な GPS 座標や機微な情報を送らないでください。メール事業者もメッセージの配送と保存に関与します。</p></section>
+<section id="retention"><h2>10. 保存期間、受信者、国外移転</h2><p>端末内のデータは、システムやバックアップの動作に応じ、置き換え、削除、アプリデータの消去まで保持されます。キャッシュの鮮度期限は即時削除を意味せず、期限切れの一時利用権は使用できなくなります。説明したサービスのネットワーク要求は MET Norway、GeoNames、Google、GitHub に届きます。ログ、受信者、処理場所、保存期間には各社のポリシーが適用され、国外で処理される場合があります。サポートメールは対応上の必要性と適用される義務に従って保存します。削除を希望する場合はご連絡ください。</p></section>
+<section id="rights"><h2>11. 管理方法と権利</h2><p>都市や設定の変更、位置情報許可の取り消し、システム通知の無効化、利用可能な UMP の選択の見直し、Android・iOS の機能によるローカルデータ消去が可能です。アンインストール後もシステムのバックアップが残る場合があります。適用法に応じ、アクセス、訂正、消去、制限、ポータビリティの請求、一部処理への異議、同意の撤回、管轄監督機関への苦情申立てが可能です。撤回前の適法な処理は無効になりません。iceland549@gmail.com にご連絡ください。外部事業者が保有するデータは、その事業者への連絡が必要な場合があります。</p></section>
+<section id="children-security"><h2>12. 子ども、安全性、変更</h2><p>Mochi Sky はアカウント不要の一般向け天気パートナーです。子どもを監督する大人は利用、許可、広告の選択を支援してください。子どもがサポートへ情報を送信した場合はご連絡ください。組み込まれたプロバイダーとの通信は HTTPS を使用しますが、完全な安全性を保証するシステムはありません。本ポリシーは機能やサービスに応じて更新し、更新日を表示します。各社の処理については下記のリンクもご覧ください。</p></section><ul class="sources"><li><a href="https://api.met.no/" rel="noopener noreferrer">MET Norway</a></li><li><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">MET Norway · CC BY 4.0</a></li><li><a href="https://www.geonames.org/export/" rel="noopener noreferrer">GeoNames</a></li><li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google</a></li><li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub</a></li></ul><p class="contact-box"><a href="mailto:iceland549@gmail.com">iceland549@gmail.com</a></p></article></main>
+  <footer class="site-footer"><div class="container"><p>© 2026 Denis Chau — Mochi Sky</p></div></footer>
+</body>
+</html>

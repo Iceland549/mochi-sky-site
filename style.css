@@ -4,7 +4,7 @@
   --bg-strong: #d9efff;
   --surface: #ffffff;
   --text: #17324f;
-  --muted: #55718c;
+  --muted: #4b657e;
   --accent: #287fc2;
   --accent-dark: #17649e;
   --border: #c7e0f2;
@@ -20,6 +20,8 @@ html {
   line-height: 1.6;
   background: var(--bg);
   color: var(--text);
+  overflow-wrap: anywhere;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -37,7 +39,8 @@ a {
 a:hover { text-decoration-thickness: 0.13em; }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+summary:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 4px;
   border-radius: 6px;
@@ -106,6 +109,19 @@ nav a[aria-current="page"] {
 
 h1, h2, h3 { line-height: 1.2; }
 
+html:lang(hi), html:lang(th) { line-height: 1.85; }
+html:lang(hi) h1, html:lang(hi) h2,
+html:lang(th) h1, html:lang(th) h2 { line-height: 1.5; letter-spacing: normal; }
+
+.language-picker { padding-top: 20px; }
+.language-picker summary { cursor: pointer; min-height: 44px; padding: 8px; width: fit-content; }
+.language-links { margin-top: 12px; padding: 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.language-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 10px; }
+.language-links a[aria-current] { color: var(--text); font-weight: 800; }
+.document-version { color: var(--muted); }
+.sources { margin-top: 32px; }
+section { scroll-margin-top: 16px; }
+
 h1 {
   margin-top: 0;
   font-size: clamp(2.1rem, 8vw, 4rem);
@@ -139,7 +155,7 @@ p, li { font-size: 1.02rem; }
   padding: 12px 18px;
   border: 2px solid var(--accent);
   border-radius: 14px;
-  background: var(--accent);
+  background: var(--accent-dark);
   color: #ffffff;
   font-weight: 800;
   text-decoration: none;
@@ -210,5 +226,3 @@ p, li { font-size: 1.02rem; }
     animation: none !important;
   }
 }
-
-================================================================================
